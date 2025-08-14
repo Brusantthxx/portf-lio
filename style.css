@@ -1,0 +1,201 @@
+/* Estilo tema escuro com iframe */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Defina as variáveis de cor para o tema escuro (padrão) */
+:root {
+    --bg-color: #0a0a0a;
+    --bg-gradient: radial-gradient(circle, rgba(10, 10, 10, 1) 5%, rgba(70, 73, 122, 1) 69%, rgba(71, 4, 196, 1) 100%);
+    --text-color: #f5f5f5;
+    --header-bg: #1e1e1e;
+    --logo-color: rgb(100, 162, 255);
+    --link-hover-color: #4a90e2;
+    --heading-color: rgb(145, 86, 255);
+    --card-bg: #1e1e1e;
+    --card-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    --footer-text-color: #aaa;
+    --iframe-bg: white;
+}
+
+/* Defina as variáveis de cor para o tema claro */
+body.light-theme {
+    --bg-color: #f5f5f5;
+    --bg-gradient: radial-gradient(circle, rgba(245, 245, 245, 1) 5%, rgba(180, 185, 255, 1) 69%, rgba(130, 90, 250, 1) 100%);
+    --text-color: #1e1e1e;
+    --header-bg: #e0e0e0;
+    --logo-color: rgba(130, 90, 250, 1);
+    --link-hover-color: #3f51b5;
+    --heading-color: #3f51b5;
+    --card-bg: #ffffff;
+    --card-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    --footer-text-color: #555;
+    --iframe-bg: #f5f5f5;
+}
+
+body {
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    min-height: 100vh;
+    font-family:"Poppins", sans-serif;
+}
+
+header {
+    background-color: var(--header-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--logo-color);
+}
+.menu {
+    display: flex;
+    gap: 1.5rem;
+}
+.menu a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.menu a:hover {
+    color: var(--link-hover-color);
+}
+section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+section h1, section h2 {
+    color: var(--heading-color);
+    margin-bottom: 1rem;
+}
+section p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+.project-card {
+    background-color: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    margin-top: 2rem;
+}
+iframe {
+    width: 100%;
+    height: 600px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 1rem;
+    background-color: var(--iframe-bg);
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--header-bg);
+    color: var(--footer-text-color);
+    margin-top: 2rem;
+}
+/* Estilo para o botão de alternar tema */
+#theme-toggle {
+    background-color: var(--header-bg);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+#theme-toggle:hover {
+    background-color: var(--text-color);
+    color: var(--header-bg);
+}
+/* Estilos para o botão de menu responsivo (hambúrguer) */
+.menu-toggle {
+    display: none; /* Inicia escondido em telas maiores */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+.menu-toggle .hamburger {
+    width: 100%;
+    height: 3px;
+    background-color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+/* Estilos quando o menu está ativo (aberto) */
+.menu-toggle.active .hamburger:nth-child(2) {
+    opacity: 0;
+}
+.menu-toggle.active .hamburger:nth-child(1) {
+    transform: translateY(8.5px) rotate(45deg);
+}
+.menu-toggle.active .hamburger:nth-child(3) {
+    transform: translateY(-8.5px) rotate(-45deg);
+}
+
+/* Transição de página */
+.fade {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.fade.show {
+    opacity: 1;
+}
+
+/* Media query para telas menores (smartphones e tablets) */
+@media (max-width: 768px) {
+    header {
+        padding: 1rem;
+    }
+    .menu {
+        display: none; /* Esconde o menu de desktop */
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        position: absolute;
+        top: 60px; /* Ajuste a altura do header aqui */
+        left: 0;
+        background-color: var(--header-bg);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        z-index: 9;
+    }
+    .menu.active {
+        display: flex; /* Mostra o menu quando a classe 'active' está presente */
+    }
+    .menu a {
+        padding: 1rem;
+        border-bottom: 1px solid var(--text-color);
+    }
+    .menu a:last-child {
+        border-bottom: none;
+    }
+    .menu-toggle {
+        display: flex; /* Mostra o botão de menu em telas menores */
+    }
+    #theme-toggle {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+    }
+    section {
+        padding: 2rem 1rem;
+    }
+}

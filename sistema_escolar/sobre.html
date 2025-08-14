@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre a Escola - ETI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1577896851231-70ef18881754') no-repeat center center;
+      background-size: cover;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: white;
+      padding: 1.5vh 3vw;
+      display: flex;
+      height: 5rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      color: #0047AB;
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2vw;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #111;
+    }
+
+    nav a:last-child {
+      color: #d90000;
+      font-weight: bold;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 5vh 2vw;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 20px;
+      padding: 3vh 4vw;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h1 {
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: 900;
+      margin-bottom: 1vh;
+      color: #1a1a1a;
+    }
+
+    .card h1 span {
+      color: #0047AB;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 1.2em;
+      text-align: justify;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 1vh;
+        align-items: flex-start;
+      }
+
+      .card {
+        padding: 5vh 5vw;
+      }
+
+      .card h1 {
+        font-size: 1.5rem;
+      }
+
+      .card p {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOGO ETI</div>
+    <nav>
+      <a href="#">SOBRE A ESCOLA</a>
+      <a href="#">AJUDA</a>
+      <a href="#">SISTEMA ETI</a>
+      <a href="index.html">ETI MAGALI TREVISAN PROENÇA</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h1>OLÁ, VOCÊ ESTÁ NO <span>ETI</span></h1>
+      <p>A Unidade da Chácara Santa Cecília é a primeira escola da rede municipal a aplicar as novas diretrizes de ensino.</p>
+
+      <p>A Prefeitura de Itapevi transformou o Cemeb Profª Magali Trevizan Proença de Almeida, na Chácara Santa Cecília, em uma escola de tempo integral. A unidade foi a primeira a passar por remodelação para atender às especificações do projeto Escola do Futuro, que faz parte do Programa Educa Itapevi, lançado em 2019.</p>
+
+      <p>A nova metodologia de ensino de Itapevi foi criada para ser implantada nas escolas do futuro recém-construídas no Parque Suburbano e no Santa Rita. Mas o método também será gradativamente aplicado em todas as unidades de ensino do município, de 1º ao 5º, do ensino fundamental.</p>
+
+      <p>A unidade na Chácara Santa Cecília passou a ser de tempo integral, já em fevereiro, no início do ano letivo. As principais modificações foram na metodologia e na ampliação do horário de atendimento dos 399 alunos, que passou a ser das 7h às 16h.</p>
+
+      <p>Em breve, a escola, que atualmente possui 13 salas de aula, passará por ampliação, com o acréscimo de mais duas salas e adequação dos espaços para inclusão de ateliê criativo, eurecateca, adaptação das salas dos professores, biblioteca, cozinha e refeitório.</p>
+
+      <p>No conteúdo programático foram acrescentados, além das matérias do currículo, as aulas eletivas escolhidas pelos próprios alunos, dentro da proposta da Escola da Escolha. Que traz para as crianças o protagonismo do seu futuro, de forma participativa, criativa e proativa, por meio do ensino orientado que incentiva a autonomia dos alunos quanto ao próprio estudo, materiais e rotina.</p>
+    </div>
+  </main>
+</body>
+</html>

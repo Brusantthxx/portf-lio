@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocorrências</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1577896851231-70ef18881754') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: white;
+      padding: 1.5vh 3vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      color: #0047AB;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2vw;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 700;
+    }
+
+    .logout-btn {
+      background-color: #f03c3c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 0.5em 1.5em;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 5vh 2vw;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 30px;
+      padding: 4vh 4vw;
+      max-width: 1100px;
+      width: 100%;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3vh;
+      flex-wrap: wrap;
+    }
+
+    .top-bar .left-btn,
+    .top-bar .right-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+      font-weight: bold;
+      border: none;
+      padding: 1em 1.5em;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    .left-btn {
+      background-color: #0047AB;
+      color: white;
+    }
+
+    .right-btn {
+      background-color: #f03c3c;
+      color: white;
+      font-size: 0.9rem;
+      padding: 1em 2em;
+    }
+
+    .right-btn::before {
+      content: "+";
+      background-color: black;
+      color: white;
+      border-radius: 50%;
+      padding: 0.3em 0.6em;
+      margin-right: 0.5em;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 2vh;
+    }
+
+    .title h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #1a1a1a;
+    }
+
+    .title span {
+      color: #0047AB;
+      font-weight: 700;
+      display: block;
+      margin-top: 0.5vh;
+    }
+
+    .title p {
+      margin-top: 1vh;
+      font-size: 1.05rem;
+    }
+
+    .ocorrencias {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2vw;
+      margin-top: 4vh;
+    }
+
+    .ocorrencia {
+      background-color: #12212d;
+      color: white;
+      padding: 2em;
+      border-radius: 25px;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .ocorrencia h3 {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 0.8em;
+    }
+
+    .vermais {
+      margin-top: 3vh;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.5em;
+    }
+
+    .vermais button {
+      background-color: #0047AB;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .vermais span {
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .ocorrencias {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .top-bar {
+        flex-direction: column;
+        gap: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOGO ETI</div>
+    <nav>
+      <a href="#">PAGINA INICIAL</a>
+      <a href="#">BOLETIM</a>
+      <a href="#">AVISOS</a>
+      <button class="logout-btn">SAIR</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="top-bar">
+        <button class="left-btn">VISUALIZAR TODOS OS ALUNOS</button>
+        <button class="right-btn">ADICIONAR OCORRÊNCIA</button>
+      </div>
+
+      <div class="title">
+        <h1>OCORRÊNCIAS</h1>
+        <span>CORRÊNCIA PARA O ALUNO LUAN ALEXANDRE</span>
+        <p>Adicione e veja ocorrências dos alunos</p>
+      </div>
+
+      <div class="ocorrencias">
+        <div class="ocorrencia">
+          <h3>ALUNO ATRAPALHOU</h3>
+          <p>O aluno Vinicius riu do colega enquanto estava apresentando o trabalho!</p>
+        </div>
+
+        <div class="ocorrencia">
+          <h3>TITULO DA ADVERTÊNCIA</h3>
+          <p>O aluno fez algo na sala de aula que chateou o amigo.</p>
+        </div>
+      </div>
+
+      <div class="vermais">
+        <button>&gt;</button>
+        <span>ver mais</span>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.querySelector(".logout-btn").addEventListener("click", () => {
+      alert("Você saiu!");
+      // window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avisos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1577896851231-70ef18881754') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: white;
+      padding: 1.5vh 3vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      color: #0047AB;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2vw;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 700;
+    }
+
+    .logout-btn {
+      background-color: #f03c3c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 0.5em 1.5em;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 5vh 2vw;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 30px;
+      padding: 4vh 4vw;
+      max-width: 1100px;
+      width: 100%;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 4vh;
+    }
+
+    .title h1 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: #1a1a1a;
+    }
+
+    .title span {
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: block;
+      margin-top: 1vh;
+    }
+
+    .title p {
+      margin-top: 1vh;
+      font-size: 1.05rem;
+    }
+
+    .avisos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2vw;
+      margin-top: 2vh;
+    }
+
+    .aviso {
+      background-color: #12212d;
+      color: white;
+      padding: 2em;
+      border-radius: 25px;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .aviso h3 {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 0.8em;
+    }
+
+    .vermais {
+      margin-top: 3vh;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.5em;
+    }
+
+    .vermais button {
+      background-color: #0047AB;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .vermais span {
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .avisos {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOGO ETI</div>
+    <nav>
+      <a href="#">PAGINA INICIAL</a>
+      <a href="#">BOLETIM</a>
+      <a href="#">OCORRÊNCIAS</a>
+      <button class="logout-btn">SAIR</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="title">
+        <h1>AVISOS</h1>
+        <span>OS AVISOS SERÃO ENVIADOS PARA TODOS OS ALUNOS E RESPONSÁVEIS</span>
+        <p>Adicione e visualiza os avisos</p>
+      </div>
+
+      <div class="avisos">
+        <div class="aviso">
+          <h3>AULA NORMAL</h3>
+          <p>Informando que no dia tal haverá aula normal.</p>
+        </div>
+
+        <div class="aviso">
+          <h3>TRAZER GARRAFA DE ÁGUA</h3>
+          <p>....dasdadadadasssssssssssssssssssssssssssssssssssssss</p>
+        </div>
+      </div>
+
+      <div class="vermais">
+        <button>&gt;</button>
+        <span>ver mais</span>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

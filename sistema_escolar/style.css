@@ -1,0 +1,394 @@
+/* style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: url('https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+header>div {
+    font-size: 1.2vw;
+    /* Use vw (viewport width) para responsividade */
+}
+
+.menu {
+    display: flex;
+    gap: 1.5vw;
+    /* Use vw para responsividade */
+    font-weight: bold;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    transition: .2s linear all;
+    font-size: 1vw;
+    /* Use vw para responsividade */
+}
+
+.menu a:hover {
+    transform: scale(1.07);
+    color: #0044cc;
+}
+
+.menu a.highlight {
+    color: red;
+    transform: scale(1);
+}
+
+.blue {
+    color: #0044cc;
+}
+
+.container {
+    max-width: 80vw;
+    /* Aumentei a largura para ocupar mais da tela */
+    margin: 2rem auto;
+    background-color: white;
+    padding: 2vw;
+    /* Use vw para padding responsivo */
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    min-height: 70vh;
+    /* Aumentei a altura mínima */
+}
+
+.container h1 {
+    font-size: 3vw;
+    /* Use vw para a fonte acompanhar a largura */
+    margin-bottom: 2vw;
+    /* Use vw para a margem acompanhar a largura */
+    color: #1c2b36;
+}
+
+.container h1 span {
+    color: #0044cc;
+    display: flex;
+    justify-content: center;
+}
+
+.container p {
+    font-size: 1.5vw;
+    /* Use vw para a fonte acompanhar a largura */
+    margin-bottom: 1.5vw;
+    /* Use vw para a margem acompanhar a largura */
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vw;
+    /* Use vw para o espaçamento acompanhar a largura */
+    justify-content: center;
+}
+
+.buttons button {
+    background-color: #fff;
+    color: #0044cc;
+    border: 2px solid #0044cc;
+    padding: 1vw 2vw;  
+    /* Use vw para o padding acompanhar a largura */
+    font-size: 1.2vw;
+    /* Use vw para a fonte acompanhar a largura */
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, border-radius 0.1s linear;
+    font-weight: 550;
+}
+
+.buttons button:hover {
+    background-color: #0044cc;
+    color: #fff;
+    transform: scale(1.05);
+    border-radius: 40px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 0.5vh 1vw;
+    /* Use vh e vw para responsividade */
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 0.8vw;
+    /* Use vw para responsividade */
+}
+
+footer .copyright {
+    font-size: 0.8vw;
+    /* Use vw para responsividade */
+}
+
+/* Estilos para o menu dropdown em telas pequenas */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: #fff;
+    color: #0044cc;
+    padding: 0.6vh 1vw;
+    /* Use vh e vw para responsividade */
+    font-size: 1vw;
+    /* Use vw para responsividade */
+    border: 2px solid #0044cc;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    display: none;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 15vw;
+    /* Use vw para largura mínima responsiva */
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 8px;
+    top: 100%;
+    left: 0;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 0.8vh 1vw;
+    /* Use vh e vw para responsividade */
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s;
+    font-size: 1vw;
+    /* Use vw para responsividade */
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.desktop-link {
+    display: block;
+    font-size: 1vw;
+    /* Use vw para responsividade */
+}
+
+/* Media query para telas menores (até 600px de largura) */
+@media (max-width: 600px) {
+    header {
+        height: auto;
+        /* Ajusta a altura automaticamente */
+        flex-direction: column;
+        /* Coloca os itens em coluna */
+        align-items: stretch;
+        /* Estica os itens na largura */
+    }
+
+    header>div {
+        text-align: center;
+        margin-bottom: 0.5rem;
+        font-size: 1.5rem;
+        /* Tamanho de fonte maior em telas pequenas */
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        /* Coloca os itens do menu em coluna */
+        align-items: center;
+        /* Centraliza os itens horizontalmente */
+        width: 100%;
+    }
+
+    .desktop-link {
+        display: none;
+        /* Esconde os links normais */
+    }
+
+    .dropbtn {
+        display: block;
+        /* Mostra o botão dropdown */
+        font-size: 1.1rem;
+        padding: 0.7rem 1rem;
+        width: 80%;
+        /* Largura do botão dropdown */
+        margin: 0 auto;
+        /* Centraliza o botão dropdown */
+        text-align: center;
+        /* Centraliza o texto dentro do botão */
+    }
+
+    .dropdown {
+        width: 80%;
+        /* Largura do container dropdown */
+        margin: 0 auto;
+        /* Centraliza o container dropdown */
+    }
+
+    .dropdown-content {
+        position: static;
+        /* O dropdown ocupa o fluxo normal */
+        display: none;
+        /* Escondido por padrão em telas pequenas */
+        width: 100%;
+        box-shadow: none;
+        border: 1px solid #ccc;
+        border-radius: 0;
+        margin-top: 0.5rem;
+        /* Adiciona um pouco de espaço abaixo do botão */
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    .dropdown-content a {
+        font-size: 1.1rem;
+        padding: 0.7rem 1rem;
+        border-bottom: 1px solid #eee;
+        text-align: center;
+        /* Centraliza o texto dos links */
+    }
+
+    .dropdown-content a:last-child {
+        border-bottom: none;
+    }
+
+    .container {
+        max-width: 95%;
+        margin: 1rem auto;
+        padding: 1.5rem;
+        min-height: auto;
+        /* Ajusta a altura automaticamente */
+    }
+
+    .container h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .container p {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+        /* Coloca os botões em coluna */
+        gap: 0.75rem;
+    }
+
+    .buttons button {
+        font-size: 1.1rem;
+        padding: 0.8rem 1.5rem;
+        width: 100%;
+        /* Ocupa toda a largura disponível */
+    }
+
+    footer {
+        position: static;
+        /* Footer ocupa o fluxo normal */
+        font-size: 0.9rem;
+        padding: 0.7rem;
+        text-align: center;
+    }
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.login-box {
+    background-color: white;
+    padding: 3vw;
+    border-radius: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    height: 80rem;
+    width: 90%;
+    max-width: 1500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-box h2 {
+    font-size: 3rem;
+    color: #1c2b36;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.login-box h1 {
+    font-size: 6rem;
+    font-weight: 800;
+    color: #1c2b36;
+    margin-bottom: 10rem;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 0.8rem 1rem;
+    margin-bottom: 2rem;
+    border: 1.5px solid #ccc;
+    border-radius: 10px;
+    font-size: 4rem;
+}
+
+.btn-login {
+    background-color: #0044cc;
+    color: white;
+    font-weight: bold;
+    border: none;
+    width: 50%;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-size: 3rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #003399;
+}
+
+.help-link {
+    display: block;
+    font-size: 2rem;
+    color: #0044cc;
+    text-decoration: none;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
